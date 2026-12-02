@@ -1,0 +1,10 @@
+
+2026-12-01 08:00:00 INFO Application started
+2026-12-01 08:01:00 INFO Dataset loaded successfully
+2026-12-01 08:02:00 WARNING Missing values detected
+2026-12-01 08:03:00 ERROR Model training failed
+2026-12-01 08:04:00 INFO Application stopped
+2026-12-01 08:05:00 ERROR Could not connect to database
+2026-12-01 08:06:00 WARNING High memory usage detected
+2026-12-01 08:07:00 DEBUG Checking model configuration
+2026-12-01 08:08:00 CRITICAL Pipeline execution failed

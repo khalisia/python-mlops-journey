@@ -1,0 +1,2 @@
+2026-12-01 08:02:00 WARNING Missing values detected
+2026-12-01 08:06:00 WARNING High memory usage detected

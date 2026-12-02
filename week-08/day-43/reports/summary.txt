@@ -1,0 +1,11 @@
+========== LOG SUMMARY ==========
+Total log entries: 9
+
+DEBUG: 1
+INFO: 3
+WARNING: 2
+ERROR: 2
+CRITICAL: 1
+
+Total errors and critical events: 3
+Total warnings: 2
